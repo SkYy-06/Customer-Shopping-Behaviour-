@@ -2,7 +2,7 @@
 
 End-to-end analysis of 3,900 retail purchases using **Python**, **PostgreSQL** and **Power BI** to study spending patterns, customer segments, product preferences and subscription behavior.
 
-![Customer Behavior Dashboard](images/dashboard.png)
+![Customer Behavior Dashboard](https://github.com/SkYy-06/Customer-Shopping-Behaviour-/blob/main/dashboard.png?raw=true)
 
 ## Dataset
 
